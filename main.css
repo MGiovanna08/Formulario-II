@@ -1,0 +1,35 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    min-height: 100vh;
+    margin: 0;
+    justify-content: center;
+    align-items: center;
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.H2IbKZRvkHbCsO0pnVFYkQHaDn?r=0&rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.login{
+    background-color: white;
+    width: 300px;
+    padding:30px;
+    text-align: center;
+}
+label{
+    display: block;
+    text-align: left;
+    margin-top:15px;
+}
+input{
+    width: 100%;
+    padding:10px;
+    margin-top: 5px;
+
+}
+button{
+    color:blue;
+    
+   
+}
